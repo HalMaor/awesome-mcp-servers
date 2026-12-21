@@ -152,6 +152,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Automated extraction, transformation, and analysis of information from documents to make their content usable by software systems.
 
 - <img src="https://avatars.githubusercontent.com/u/166614754?s=200&v=4" height="14"/> [Adeu](https://github.com/dealfluence/adeu) - Automated DOCX Redlining Engine and "Virtual DOM" for Microsoft Word. Enables agents to read, diff, edit, and negotiate contracts locally or via live COM interop.
+- <img src="https://coreforge10.com/favicon.ico" height="14"/> [CoreForge 10](https://github.com/HalMaor/coreforge10-cursor) - Local 2-tool stdio MCP coprocessor (`cf10-agent`) for on-device multi-core CPU SIMD and GPU batch extraction of PDFs, scanned OCR documents, Word (`.docx`) and Excel (`.xlsx`) files, multi-million-line JSONL/CSV logs, saved HTML pages, and spatial distance joins into deterministic SQLite/CSV/JSONL sinks across macOS, Linux, and Windows (Microsoft Store).
 
 
 <br />
